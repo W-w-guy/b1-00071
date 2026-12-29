@@ -1,0 +1,39 @@
+[PASS] [AC1] V01 brief.md 存在且 ≥800 字且含 R1-R3 与全部 F01~F10 | brief.md=1200 字 feats=10/10 缺=[]
+[PASS] [AC1] V02 data.json 16 条 × 6 字段 | rows=16 fields=cat,code,name,on_sale,price_fen,spec sold_out=3
+[PASS] [AC1] V03 rubric.md 24 条（Q-01..Q-24） | rows=24 first=Q-01 last=Q-24
+[PASS] [AC1] V04 参考成品 3 文件存在且非空 | index.html=2884B styles.css=1637B app.js=4963B
+[PASS] [AC1] V05 3 张线框 PNG 存在且 ≥5KB | wf_home.png=25555B wf_products.png=24314B wf_inquiry.png=21298B
+[PASS] [AC1] V35 被校验的文本文件全部纯 LF（无 CRLF） | 含 CRLF 文件数=0 []
+PARTS 4/4 brief.md=1200 字 data.json=16 条 reference/index.html=2884B rubric.md=24 条
+[PASS] [AC2] V06 全新目录 http=200 并渲染三张首页卡 | http=200 cards=3 fresh_dir=yes
+[PASS] [AC2] V07 外网请求数 = 0 | requests=4 hosts=['127.0.0.1:34411'] external=0
+[PASS] [AC2] V08 console 报错数 = 0 | console_errors=0
+[PASS] [AC2] V09 375px 无横向滚动 | scrollWidth=375 <= 375
+[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=214
+[PASS] [AC2] V20 F01 三张卡片内容由 data.json 渲染 | about=鼎厨不锈钢设备有限公司成立于 2008 年（虚构 products=共 16 个型号，覆盖 5 个品类。
+[PASS] [AC2] V11 F02 第一页恰 6 行且编号等于 data.json 前 6 条 | rows=6 codes=['KT-7-101', 'KT-7-102', 'KT-7-103', 'KT-7-104', 'KT-7-105', 'KT-7-106']
+[PASS] [AC2] V12 F03 品类筛选后行数与品类一致 | cat=灶具设备 rows=4 expect=4 col=['灶具设备']
+[PASS] [AC2] V13 F04 排序：升序首行=最低价、降序首行=最高价 | asc_first=[180000] expect=180000 desc_first=[2180000] expect=2180000
+[PASS] [AC2] V14 F05 分页：第 2 页为第 7~12 条且显示第 2/3 页 | page2_rows=6 first=['KT-7-107'] info=第 2/3 页（共 16 条）
+[PASS] [AC2] V15 F06 已停售 3 个按钮 disabled 且文字为已停售 | off=['KT-7-104', 'KT-7-108', 'KT-7-114'] states=[(True, '已停售'), (True, '已停售'), (True, '已停售')]
+[PASS] [AC2] V16 F07 无匹配时显示空态并隐藏表格 | empty.hidden=False tbl.hidden=True rows=0
+[PASS] [AC2] V17 F08 同一型号加两次，询价清单从 1 项变 2 项 | cart1=已加入询价：1 项 KT-7-101 cart2=已加入询价：2 项 KT-7-101
+[PASS] [AC2] V18 F09 10 位手机号被拒且不出回执；11 位通过并出回执号 | err=请填写 11 位手机号 receipt_hidden_after_bad=True good_receipt=回执号：RCPT-20261228-0001（已收到
+[PASS] [AC2] V19 F10 第二次回执号为 0002 且表单已清空 | receipt2=回执号：RCPT-20261228-0002（已收到 company_after=''
+[PASS] [AC2] V21 逐页并集恰为 16 条（不重不漏） | union=16 unique=16
+[PASS] [AC2] V22 价格整数分与页面两位小数一致 | fen=780000 text=7800.00
+[PASS] [AC2] V23 品类选项=5 且各品类首屏行数与 data.json 独立统计一致 | options=5 per_cat={'制冷设备': 4, '消毒清洗': 4, '灶具设备': 4, '调理设备': 4} expect={'制冷设备': 4, '消毒清洗': 4, '灶具设备': 4, '调理设备': 4}
+[PASS] [AC3] V24 rubric 24 行 × 5 列可解析 | rows=24 cols=[5]
+[PASS] [AC3] V25 类型分布恰为 视觉6 / 功能12 / 定量6 | counts={'视觉': 6, '功能': 12, '定量': 6} expect={'视觉': 6, '功能': 12, '定量': 6}
+[PASS] [AC3] V26 阈值列全部非空 | empty=0
+[PASS] [AC3] V27 是否列只允许 是 或 否 | values=['是']
+[PASS] [AC3] V28 阈值列每条含数字 | no_digit=0
+[PASS] [AC3] V29 另一段正则独立重数恰为 24 条且与解析一致 | regex_rows=24 first=['Q-01'] last=['Q-24']
+[PASS] [AC3] V30 判定方法列全部非空 | empty=0
+[PASS] [AC4] V31 SOURCES.md 列全 4 个素材 | rel=['data.json', 'wireframes/wf_home.png', 'wireframes/wf_inquiry.png', 'wireframes/wf_products.png']
+[PASS] [AC4] V32 每条素材含 训练 与 改写 两词 | 训练=5 改写=5
+[PASS] [AC4] V33 sha256 与盘上文件逐位一致 | checked=4 bad=[]
+[PASS] [AC4] V34 无外链 / 第三方素材 | links=1 external=0
+[PASS] [AC5] V36 metadata：code/scene/type/rubric_count=24 | code=00071 scene=qygy type=Visual Coding 网站开发 rubric_count=24
+[PASS] [AC5] V37 与相邻同场景单的关键词交集 = 0 | mine=6 inter={}
+SUMMARY 37/37 PASS | FAIL 0 | SKIP 0
