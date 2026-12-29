@@ -1,0 +1,130 @@
+[
+ {
+  "code": "KT-7-101",
+  "name": "双头双尾炒灶",
+  "cat": "灶具设备",
+  "spec": "功率 2×25 kW",
+  "price_fen": 1280000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-102",
+  "name": "单头大锅灶",
+  "cat": "灶具设备",
+  "spec": "锅径 800 mm",
+  "price_fen": 860000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-103",
+  "name": "三门海鲜蒸柜",
+  "cat": "灶具设备",
+  "spec": "容量 3×12 盘",
+  "price_fen": 960000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-104",
+  "name": "台式煲仔炉",
+  "cat": "灶具设备",
+  "spec": "功率 4×3.5 kW",
+  "price_fen": 320000,
+  "on_sale": false
+ },
+ {
+  "code": "KT-7-105",
+  "name": "四门高身冷藏柜",
+  "cat": "制冷设备",
+  "spec": "有效容积 1200 L",
+  "price_fen": 1580000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-106",
+  "name": "六门高身冷冻柜",
+  "cat": "制冷设备",
+  "spec": "有效容积 1800 L",
+  "price_fen": 2180000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-107",
+  "name": "卧式冷柜",
+  "cat": "制冷设备",
+  "spec": "长度 1800 mm",
+  "price_fen": 780000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-108",
+  "name": "制冰机",
+  "cat": "制冷设备",
+  "spec": "产量 120 kg/24h",
+  "price_fen": 640000,
+  "on_sale": false
+ },
+ {
+  "code": "KT-7-109",
+  "name": "不锈钢工作台",
+  "cat": "调理设备",
+  "spec": "尺寸 1800×750×800 mm",
+  "price_fen": 360000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-110",
+  "name": "三层六盘烤箱",
+  "cat": "调理设备",
+  "spec": "烤盘 6 盘",
+  "price_fen": 1180000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-111",
+  "name": "绞肉机",
+  "cat": "调理设备",
+  "spec": "产量 300 kg/h",
+  "price_fen": 420000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-112",
+  "name": "切菜机",
+  "cat": "调理设备",
+  "spec": "产量 500 kg/h",
+  "price_fen": 460000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-113",
+  "name": "双门消毒柜",
+  "cat": "消毒清洗",
+  "spec": "功率 3.5 kW",
+  "price_fen": 560000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-114",
+  "name": "揭盖式洗碗机",
+  "cat": "消毒清洗",
+  "spec": "处理量 90 篮/h",
+  "price_fen": 980000,
+  "on_sale": false
+ },
+ {
+  "code": "KT-7-115",
+  "name": "不锈钢洗手池",
+  "cat": "消毒清洗",
+  "spec": "尺寸 1200×600 mm",
+  "price_fen": 180000,
+  "on_sale": true
+ },
+ {
+  "code": "KT-7-116",
+  "name": "污碟回收台",
+  "cat": "消毒清洗",
+  "spec": "尺寸 1500×750 mm",
+  "price_fen": 240000,
+  "on_sale": true
+ }
+]

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鼎厨不锈钢设备有限公司 · 商用不锈钢厨房设备</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" id="skip" href="#main">跳到正文</a>
+<header class="hdr">
+  <span class="brand" id="brand">鼎厨不锈钢设备有限公司</span>
+  <nav aria-label="main">
+    <a id="navHome" href="#home">首页</a>
+    <a id="navProducts" href="#products">产品</a>
+    <a id="navInquiry" href="#inquiry">询价</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <section id="home">
+    <h1 id="h1">商用不锈钢厨房设备整体解决方案</h1>
+    <p id="lead">鼎厨不锈钢设备有限公司专注商用不锈钢厨房设备，提供从选型到交付的完整服务。下方产品参数表可按品类筛选与排序。</p>
+    <div class="home-grid">
+      <div class="home-card" data-card="about"><h2>关于我们</h2><p id="cardAbout"></p></div>
+      <div class="home-card" data-card="products"><h2>产品与参数</h2><p id="cardProducts"></p></div>
+      <div class="home-card" data-card="service"><h2>服务承诺</h2><p>提供选型咨询、图纸确认与交期跟踪；询价表单提交后立即给出回执号。</p></div>
+    </div>
+  </section>
+  <section id="products">
+    <h2>产品参数</h2>
+    <div class="controls">
+      <label>品类 <select id="catSel"></select></label>
+      <label>排序 <select id="sortSel">
+        <option value="default">默认</option>
+        <option value="price_asc">价格升序</option>
+        <option value="price_desc">价格降序</option>
+        <option value="name_asc">名称</option>
+      </select></label>
+    </div>
+    <table id="tbl">
+      <thead><tr><th>编号</th><th>名称</th><th>品类</th><th>规格</th><th>价格（元）</th><th>操作</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p id="empty" hidden>没有匹配的产品，请调整筛选条件。</p>
+    <div class="pager">
+      <button id="prevBtn" type="button">上一页</button>
+      <span id="pageInfo"></span>
+      <button id="nextBtn" type="button">下一页</button>
+    </div>
+    <p id="cart" aria-live="polite"></p>
+  </section>
+  <section id="inquiry">
+    <h2>询价</h2>
+    <form id="inqForm" novalidate>
+      <label class="fld">公司名称 <input id="fCompany" name="company" type="text"></label>
+      <label class="fld">联系人 <input id="fContact" name="contact" type="text"></label>
+      <label class="fld">手机号 <input id="fPhone" name="phone" type="text" inputmode="numeric"></label>
+      <button id="submitBtn" type="submit">提交询价</button>
+    </form>
+    <p id="formErr" role="alert"></p>
+    <p id="receipt" hidden></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

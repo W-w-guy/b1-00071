@@ -1,0 +1,8 @@
+[CAUGHT ] M01 品类筛选失效 -> V12 必红 | reference/app.js | 3 条 FAIL: [FAIL] [AC2] V12 F03 品类筛选后行数与品类一致 | cat=灶具设备 rows=6 expect=4 col=['制冷设备', '灶具设备']
+[CAUGHT ] M02 升序变降序 -> V13 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V13 F04 排序：升序首行=最低价、降序首行=最高价 | asc_first=[2180000] expect=180000 desc_first=[2180000] expect=2180000
+[CAUGHT ] M03 已停售不禁点 -> V15 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V15 F06 已停售 3 个按钮 disabled 且文字为已停售 | off=['KT-7-104', 'KT-7-108', 'KT-7-114'] states=[(False, '已停售'), (Fals
+[CAUGHT ] M04 加询价不累加 -> V17 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V17 F08 同一型号加两次，询价清单从 1 项变 2 项 | cart1=已加入询价：1 项 KT-7-101 cart2=已加入询价：1 项 KT-7-101
+[CAUGHT ] M05 回执号恒为 0001 -> V19 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V19 F10 第二次回执号为 0002 且表单已清空 | receipt2=回执号：RCPT-20261228-0001（已收到 company_after=''
+[CAUGHT ] M06 手机号位数校验被放宽 -> V18 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V18 F09 10 位手机号被拒且不出回执；11 位通过并出回执号 | err= receipt_hidden_after_bad=False good_receipt=回执号：RCPT-20261228-000
+MUTATION 抓到 6/6（每条 [CAUGHT] = 故意改坏后 verify 正确地变红；看的是 MISSED 与 INVALID 是否为 0）
+CAUGHT 6 / MISSED 0 / INVALID 0
